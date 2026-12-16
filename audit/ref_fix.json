@@ -1,0 +1,36 @@
+{
+ "found": {
+  "Wilks2011": [
+   "Statistical Methods in the Atmospheric Sciences",
+   2026,
+   "",
+   "10.1016/c2025-0-02019-7",
+   ""
+  ],
+  "Prudhomme2012": [
+   "How Well Do Gridded Datasets of Observed Daily Precipitation Compare over Australia?",
+   2015,
+   "Contractor Alexander Donat Herold",
+   "10.1155/2015/325718",
+   "Advances in Meteorology"
+  ],
+  "Kessler1969": [
+   "On the Distribution and Continuity of Water Substance in Atmospheric Circulations",
+   1969,
+   "Kessler",
+   "10.1007/978-1-935704-36-2_1",
+   "On the Distribution and Continuity of Water Substance in Atmospheric Circulations"
+  ],
+  "Rossi2020": [
+   "RainNet v1.0: a convolutional neural network for radar-based precipitation nowcasting",
+   2020,
+   "Ayzel Scheffer Heistermann",
+   "10.5194/gmd-2020-30",
+   ""
+  ]
+ },
+ "missing": [
+  "Shi2015",
+  "Huffman2020"
+ ]
+}

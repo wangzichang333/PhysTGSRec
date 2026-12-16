@@ -110,8 +110,8 @@ SECTIONS = [
                    "non-stationarity of the regional climate (5). Neither family simultaneously "
                    "achieves accuracy, physical consistency and low cost."),
     ("p", "Machine learning has changed this picture. Convolutional recurrent networks "
-                   "learn spatiotemporal patterns directly from data (6, 7), transformer-based "
-                   "global models now rival operational medium-range forecasts (8, 9, 10), and "
+                   "learn spatiotemporal patterns directly from data (6, 7, 33), transformer-based "
+                   "global models now rival operational medium-range forecasts (8, 9, 10, 27), and "
                    "generative models reproduce the spatial texture of intense convective "
                    "rainfall (11, 12). Three problems remain unsolved. First, purely data-driven "
                    "models are unconstrained: nothing in a mean-squared loss prevents a forecast "
@@ -218,28 +218,29 @@ SECTIONS = [
           "regional cycle is strongly continental: the domain mean rises from {MEAN_JAN} mm "
           "per day in January to {MEAN_JUL} mm per day in July (Table 1 and Figure 1)."),
     ("table", "T1"),
-    ("p",                                           "The data are divided into three chronologically ordered blocks. The training "
-                   "block covers {TRAIN_INIT} start dates ({TRAIN_RANGE}); the validation block "
-                   "covers {VAL_INIT} start dates ({VAL_RANGE}); and the test block covers "
-                   "{TEST_INIT} start dates ({TEST_RANGE}). The blocks are separated by "
-                   "withholding start dates, not by removing target days: no start date falls "
-                   "within {HIST} days before the first start date of the next block. Measured "
-                   "on start dates the gap is 19 days from training to validation and 6 days "
-                   "from validation to test; measured on target dates, which is the quantity "
-                   "that matters, the three target-date sets are disjoint and share exactly zero "
-                   "days. The test block spans {TEST_SEASONS}, that is, one full autumn-winter "
-                   "cycle, and therefore samples both the decaying monsoon rainfall of September "
-                   "and the dry, cold-season precipitation of January-February. All "
-                   "normalisation statistics and the climatological reference are computed from "
-                   "the training block alone; the test block is not consulted for any "
-                   "hyper-parameter, model selection or post-processing decision. A sample is "
-                   "defined by its start date: the input is the {HIST}-day history of the six "
-                   "predictor stacks ending on the start date, and the target is the "
-                   "precipitation on the following {HORIZON} days. The extreme case analysed in "
-                   "Section 3.3 is ({CASE_DATE}), the day with the largest domain-mean observed "
-                   "precipitation within the test block ({CASE_MEAN} mm per day). The analysis "
-                   "is the NOAA CPC unified product (20); the satellite-gauge combination of "
-                   "IMERG (22) was considered as a cross-check but not used as the target."),
+    ("p",                                           "The data are divided into three chronologically ordered blocks. The "
+                   "training block covers {TRAIN_INIT} start dates ({TRAIN_RANGE}); the "
+                   "validation block covers {VAL_INIT} start dates ({VAL_RANGE}); and the test "
+                   "block covers {TEST_INIT} start dates ({TEST_RANGE}). The blocks are "
+                   "separated by withholding start dates, not by removing target days: no "
+                   "start date falls within {HIST} days before the first start date of the "
+                   "next block. Measured on start dates the gap is 19 days from training to "
+                   "validation and 6 days from validation to test; measured on target dates, "
+                   "which is the quantity that matters, the three target-date sets are "
+                   "disjoint and share exactly zero days. The test block spans {TEST_SEASONS}, "
+                   "that is, one full autumn-winter cycle, and therefore samples both the "
+                   "decaying monsoon rainfall of September and the dry, cold-season "
+                   "precipitation of January-February. All normalisation statistics and the "
+                   "climatological reference are computed from the training block alone; the "
+                   "test block is not consulted for any hyper-parameter, model selection or "
+                   "post-processing decision. A sample is defined by its start date: the input "
+                   "is the {HIST}-day history of the six predictor stacks ending on the start "
+                   "date, and the target is the precipitation on the following {HORIZON} days. "
+                   "The extreme case analysed in Section 3.3 is ({CASE_DATE}), the day with "
+                   "the largest domain-mean observed precipitation within the test block "
+                   "({CASE_MEAN} mm per day). The analysis is the NOAA CPC unified product "
+                   "(20); the satellite-gauge combination of IMERG (23, 24) (22) was "
+                   "considered as a cross-check but not used as the target."),
 
     ("figure", "F1"),
     ("h2", "2.2 Overall Framework"),
@@ -287,12 +288,12 @@ SECTIONS = [
           "convergence of the layer-mean moisture flux; level 2 adds the warm-rain chain"),
     ("equation", r"L_{\mathrm{phys}}^{c} = \left\| \frac{\partial P}{\partial t} + \nabla \cdot \overline{qV} \right\|^{2}"),
     ("p",               "levels 2 and 3 add the warm-rain microphysical chain of a Kessler-type "
-              "scheme (condensation, autoconversion and sedimentation at L2; "
-              "accretion, evaporation and saturation adjustment at L3), and level 4 "
-              "adds the ice-phase deposition and melting diagnostics of a "
-              "Morrison-type bulk scheme. Table 3 lists the five cumulative levels. "
-              "All residuals are evaluated in physical units on the full field, "
-              "averaged over the sample, and combined with fixed, documented weights."),
+                   "scheme (32, 30) (condensation, autoconversion and sedimentation at L2; "
+                   "accretion, evaporation and saturation adjustment at L3), and level 4 adds "
+                   "the ice-phase deposition and melting diagnostics of a Morrison-type bulk "
+                   "scheme (31). Table 3 lists the five cumulative levels. All residuals are "
+                   "evaluated in physical units on the full field, averaged over the sample, "
+                   "and combined with fixed, documented weights."),
     ("table", "T2"),
 
     ("h2", "2.5 Uncertainty-Aware Loss Weighting"),
@@ -301,12 +302,13 @@ SECTIONS = [
                    "dropout active, giving the epistemic variance σ² of the forecast (18). The "
                    "weight of the physical term is then set to"),
     ("equation", r"\lambda\left(\sigma^{2}\right) = \lambda_{b} \frac{\sigma_{0}^{2}}{\sigma_{0}^{2} + \sigma^{2}}"),
-    ("p",               "where \u03bb_b = {LAM_B} and \u03c3\u2080\u00b2 is a reference variance estimated from the "
-              "first training step, and the objective is L = L_data + lambda L_phys. "
-              "The constraint is therefore enforced where the network is confidently "
-              "wrong and relaxed where it is already uncertain. This scheme is "
-              "compared in Section 3.4 with a fixed weight, a linear warm-up, and the "
-              "homoscedastic uncertainty weighting of Kendall et al. (18)."),
+    ("p",               "where λ_b = {LAM_B} and σ₀² is a reference variance estimated from the "
+                   "first training step, and the objective is L = L_data + lambda L_phys. The "
+                   "constraint is therefore enforced where the network is confidently wrong "
+                   "and relaxed where it is already uncertain. This scheme is compared in "
+                   "Section 3.4 with a fixed weight, a linear warm-up, and the homoscedastic "
+                   "uncertainty weighting of Kendall et al. (18) and an adaptive weighting of "
+                   "the physics residual (26)."),
 
     ("h2", "2.6 Experimental Design and Verification"),
     ("p",               "Four statistical references are used: climatology, the weekly mean (a "
@@ -314,7 +316,7 @@ SECTIONS = [
               "equal-weight persistence-climatology blend. Five deep-learning "
               "baselines use the same encoder and the same output head as the "
               "proposed model with the modelling idea removed: a U-Net, a "
-              "convolutional LSTM, a PredRNN-style recurrent stack, a simplified "
+              "convolutional LSTM, a PredRNN-style recurrent stack (25), a simplified "
               "deterministic DGMR (no discriminator, single latent sample, single "
               "refinement trunk) and TGSRec without the physics gate or the physical "
               "residuals. Operational IFS HRES forecasts are verified on the same "
@@ -377,23 +379,22 @@ SECTIONS = [
               "parameters, two and a half times PC-TCT, changes nothing either: the "
               "threat score at 1 mm per day is identical at both widths, {UNET20_ETS} "
               "and {UNET_ETS1}."),
-    ("p",               "A flat score is evidence of saturation only for the quantity measured, "
-              "so the check was repeated at every threshold the verification uses. At "
-              "5 mm per day the equitable threat score is {C5_96K}, {C5_116K} and "
-              "{C5_244K} at the three widths, a spread of {C5_GAP} against a seed "
-              "standard deviation of {C5_SD}; at 10 mm per day the spread is "
-              "{C10_GAP} against {C10_SD}. Both sit inside the noise, so the plateau "
-              "is not an artefact of the 1 mm threshold. The one threshold that "
-              "appears to move is 0.1 mm per day, where the 116,568-parameter model "
-              "reaches 0.033 against 0.008 at 96,612. Under the correct paired "
-              "statistic that difference is not resolved either: the five per-seed "
-              "differences average {C01_GAP} with a paired standard deviation of "
-              "{C01_PSD}, giving t = {C01_T}. The apparent effect comes from dividing "
-              "a difference of means by the seed standard deviation of one arm "
-              "(0.006), which is smaller than the paired scatter by a factor of five. "
-              "We therefore do not claim that capacity buys skill at the drizzle "
-              "floor. Above 1 mm per day, where the events that matter operationally "
-              "live, the plateau holds at every threshold tested."),
+    ("p",               "A flat score is evidence of saturation only for the quantity measured, so "
+                   "the check was repeated at every threshold the verification uses. At 5 mm "
+                   "per day the equitable threat score is {C5_96K}, {C5_116K} and {C5_244K} at "
+                   "the three widths, a spread of {C5_GAP} against a seed standard deviation "
+                   "of {C5_SD}; at 10 mm per day the spread is {C10_GAP} against {C10_SD}. "
+                   "Both sit inside the noise, so the plateau is not an artefact of the 1 mm "
+                   "threshold. The one threshold that appears to move is 0.1 mm per day, where "
+                   "the 116,568-parameter model reaches 0.033 against 0.008 at 96,612. Under "
+                   "the correct paired statistic that difference is not resolved either: the "
+                   "five per-seed differences average {C01_GAP} with a paired standard "
+                   "deviation of {C01_PSD}, giving t = {C01_T}. The apparent effect comes from "
+                   "dividing a difference of means by the seed standard deviation of one arm "
+                   "(0.006), which is smaller than the paired scatter by a factor of five. We "
+                   "therefore do not claim that capacity buys skill at the drizzle floor. "
+                   "Above 1 mm per day, where the events that matter operationally live (29), "
+                   "the plateau holds at every threshold tested."),
     ("p",                                                                                                                                                                                                                   "This is the paper's main finding, and it "
                                                                                                                 "is a statement about the task rather "
                                                                                                                 "than about any one model: for a "
@@ -475,14 +476,14 @@ SECTIONS = [
                                                         "separate from climatology either, and we "
                                                         "make no claim that it does."),
     ("figure", "F4"),
-    ("p",               "Operational IFS HRES forecasts are available for all 176 test start "
-              "dates and were verified on exactly the same dates, leads and grid "
-              "points, reaching an RMSE of {IFS_RMSE} mm per day and a CSI of "
-              "{IFS_CSI1} at 1 mm per day. This comparison is a reference point, not "
-              "a claim of superiority over operational NWP: the reference fields are "
-              "interpolated to the verification grid, the verification uses a gauge "
-              "analysis that penalises smooth fields in the upper tail, and no "
-              "operational assimilation cycle is reproduced here."),
+    ("p",               "Operational IFS HRES forecasts are available for all 176 test start dates "
+                   "and were verified on exactly the same dates, leads and grid points, "
+                   "reaching an RMSE of {IFS_RMSE} mm per day and a CSI of {IFS_CSI1} at 1 mm "
+                   "per day. This comparison is a reference point, not a claim of superiority "
+                   "over operational NWP: the reference fields are interpolated to the "
+                   "verification grid, the verification uses a gauge analysis that penalises "
+                   "smooth fields in the upper tail (28), and no operational assimilation "
+                   "cycle is reproduced here."),
     ("table", "T5"),
     ("table", "T6"),
 

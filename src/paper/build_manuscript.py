@@ -67,7 +67,9 @@ FID_FILE = {"F1": "Figure1_domain_and_route", "F2": "Figure2_architecture",
 
 
 def build_docx(doc, c, tabs, allow_missing):
-    doc.add_heading(fill(master.TITLE, c), level=0)
+    # the title, authors and affiliations are emitted by fb.build_skeleton(); adding a
+    # level-0 heading here printed the title twice
+    # doc.add_heading(fill(master.TITLE, c), level=0)
     for a in master.AUTHORS:
         p = doc.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -146,6 +148,20 @@ def main():
             c.pop(k)
 
     doc = fb.build_skeleton({"title": master.TITLE, "authors": []})
+    # ---- front-matter block required by the Frontiers guidelines: word count and the
+    # number of figures and tables, computed rather than typed so it cannot drift.
+    import re as _re
+    _words = 0
+    for _kind, _val in master.SECTIONS:
+        if _kind == "p":
+            _words += len(_re.findall(r"[A-Za-z0-9][A-Za-z0-9'\\-]*", fill(_val, c)))
+    _n_tab = len(tabs)
+    _n_fig = sum(1 for _k, _v in master.SECTIONS if _k == "figure")
+    _fm = doc.add_paragraph()
+    _r = _fm.add_run(f"Word count: {_words:,}. Figures: {_n_fig}. Tables: {_n_tab}.")
+    _r.font.size = Pt(10)
+    _r.font.italic = True
+
     build_docx(doc, c, tabs, a.allow_missing)
 
     # ---- references (only those actually cited), then captions, then tables

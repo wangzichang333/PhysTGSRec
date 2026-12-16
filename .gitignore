@@ -1,0 +1,52 @@
+# ---- model weights and raw prediction tensors ----
+# A single run holds best.ckpt (0.4 MB), test_pred.npz (6.7 MB) and val_pred.npz (6.3 MB),
+# and there are 703 run directories. That is 1.4 GB of tensors that can be regenerated from
+# the training script given the data, so they stay out of the repository. Every number the
+# manuscript quotes is committed under results/ and audit/, from which the tables rebuild.
+runs/*/best.ckpt
+runs/*/test_pred.npz
+runs/*/val_pred.npz
+runs/stat/
+
+# ---- raw and intermediate data ----
+# CPC and NCEP are public products; download_cpc.py and download_ncep.py fetch them and
+# build_dataset.py rebuilds everything under data_proc/.
+data/
+data_proc/
+*.nc
+*.grib
+*.grb
+
+# ---- derived figure formats ----
+# PNG is what the manuscript embeds and what a reader can open. The 300 dpi TIFF masters are
+# produced by src_v2/figures.py on demand and would add 104 MB.
+figures/*.tif
+
+# ---- release staging ----
+# release/ is an assembled copy of the repository (498 files, 558 MB before exclusions).
+# prepare_release.py regenerates it.
+release/
+
+# ---- logs and scratch ----
+logs/
+*.log
+logs/*.txt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- editors and OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- local overrides ----
+*.local
+.env

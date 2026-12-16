@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "gate_on": {
+      "RMSE": 5.285260822452083,
+      "MAE": 2.413602828979492,
+      "CSI@1": 0.3107898863859896
+    },
+    "gate_off": {
+      "RMSE": 5.288858346441714,
+      "MAE": 2.288306951522827,
+      "CSI@1": 0.30199758499457646
+    }
+  },
+  "seed_rmse": [
+    5.303023509457415,
+    5.299366858732314,
+    5.257963107980113,
+    5.280701374610205,
+    5.2852492614803745
+  ],
+  "mean_abs_diff": 0.3807746171951294,
+  "relative_change_pct": 18.91635398691702,
+  "dRMSE_gate_off_minus_on": 0.0035975239896304245,
+  "note": "gate_on and gate_off are five-seed means of the identical configuration; the gate was toggled with the weights frozen and both arms scored with the same verification code on the same test block.",
+  "history_note": "Measured on three backbone generations: single-scale 0.007 (inside noise), two-scale 0.151 (3x noise), three-scale + skip 0.004 (inside noise). The physics gate therefore does not have a stable, reproducible effect on accuracy across architectures; the single 0.151 measurement was architecture-specific and is NOT used as evidence of a benefit.",
+  "verdict": "not robust across architectures"
+}

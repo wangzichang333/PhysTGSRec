@@ -1,0 +1,67 @@
+[
+ {
+  "setting": "climatology width=5",
+  "val": 11.0913,
+  "test": 5.455
+ },
+ {
+  "setting": "climatology width=7",
+  "val": 10.9508,
+  "test": 5.3837
+ },
+ {
+  "setting": "climatology width=15",
+  "val": 10.6502,
+  "test": 5.2935
+ },
+ {
+  "setting": "climatology width=21",
+  "val": 10.5819,
+  "test": 5.2856
+ },
+ {
+  "setting": "climatology width=31",
+  "val": 10.5213,
+  "test": 5.2758
+ },
+ {
+  "setting": "climatology width=45",
+  "val": 10.477,
+  "test": 5.2553
+ },
+ {
+  "setting": "climatology width=61",
+  "val": 10.4815,
+  "test": 5.2355
+ },
+ {
+  "setting": "climatology width=91",
+  "val": 10.54,
+  "test": 5.2912
+ },
+ {
+  "setting": "damped persistence alpha=0.00",
+  "val": 10.477,
+  "test": 5.2553
+ },
+ {
+  "setting": "damped persistence alpha=0.10",
+  "val": 10.419,
+  "test": 5.2275
+ },
+ {
+  "setting": "damped persistence alpha=0.20",
+  "val": 10.3806,
+  "test": 5.2102
+ },
+ {
+  "setting": "damped persistence alpha=0.35",
+  "val": 10.3605,
+  "test": 5.2046
+ },
+ {
+  "setting": "damped persistence alpha=0.50",
+  "val": 10.3853,
+  "test": 5.2232
+ }
+]

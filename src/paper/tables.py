@@ -145,7 +145,7 @@ def table_levels(master) -> Dict:
 
 
 WLABEL = {"fixed_0.1": "Fixed λ = 0.1", "linear_warmup": "Linear warm-up of λ",
-          "kendall": "Homoscedastic uncertainty weighting (Kendall et al., 2018)",
+          "kendall": "Homoscedastic uncertainty weighting (18)",
           "mc_dropout": "MC-dropout uncertainty weighting (this study)",
           "pctct_only": "PC-TCT modulation only (no physics loss)",
           "physloss_only": "Physics loss only (no PC-TCT modulation)"}

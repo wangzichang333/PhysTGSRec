@@ -170,7 +170,7 @@ def fig1_domain_and_route(data, master):
     _coast(ax, data.lat, data.lon)
     _map_setup(ax, data.lat, data.lon)
     ax.tick_params(labelsize=FS_TICK)
-    ax.set_title("(a) Mean daily precipitation", fontsize=9.0, loc="left", pad=5)
+    ax.set_title("(A) Mean daily precipitation", fontsize=9.0, loc="left", pad=5)
 
     # ---------------- (b) sample field
     ax = axes[1]
@@ -183,7 +183,7 @@ def fig1_domain_and_route(data, master):
     _coast(ax, data.lat, data.lon)
     _map_setup(ax, data.lat, data.lon)
     ax.tick_params(labelsize=FS_TICK)
-    ttl = f"(b) Observed field, {case_d}" if case_d else "(b) Observed field"
+    ttl = f"(B) Observed field, {case_d}" if case_d else "(B) Observed field"
     ax.set_title(ttl, fontsize=9.0, loc="left", pad=5)
 
     # ---------------- (c) annual cycle
@@ -208,7 +208,7 @@ def fig1_domain_and_route(data, master):
     ax.set_axisbelow(True)
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
-    ax.set_title("(c) Annual cycle", fontsize=9.0, loc="left", pad=5)
+    ax.set_title("(C) Annual cycle", fontsize=9.0, loc="left", pad=5)
 
     fig.subplots_adjust(left=0.06, right=0.985, top=0.90, bottom=0.22)
     _save(fig, "Figure1_domain_and_route")
@@ -442,12 +442,12 @@ def fig4_lead(master):
                      for m in src if m in [s[0] for s in series])
             pad = (hi - lo) * 0.12
             ax.set_ylim(lo - pad, hi + pad)
-        ax.text(0.02, 0.96, letter, transform=ax.transAxes, fontsize=FS_PANEL,
+        ax.text(-0.02, 1.06, f"({letter.upper()})", transform=ax.transAxes, fontsize=FS_PANEL,
                 fontweight="bold", va="top")
 
-    panel(axes[0], rmse, "RMSE (mm/day)", "(a)", zoom=True)
+    panel(axes[0], rmse, "RMSE (mm/day)", "(A)", zoom=True)
     if csi:
-        panel(axes[1], csi, "CSI at 1 mm/day", "(b)")
+        panel(axes[1], csi, "CSI at 1 mm/day", "(B)")
     handles, labels = axes[0].get_legend_handles_labels()
     order = list(range(len(labels)))
     # put the reference last and the study second
@@ -484,7 +484,7 @@ def fig5_synoptic(data, master):
     sl = slice(2, -2, 8)
     ax.quiver(data.lon[sl], data.lat[sl], data.raw[k][sl, sl, 2], data.raw[k][sl, sl, 3],
               color="0.15", scale=250, width=0.003)
-    ax.set_title(f"(a) Precipitation, {d}", fontsize=9.0, loc="left")
+    ax.set_title(f"(A) Precipitation, {d}", fontsize=9.0, loc="left")
     ax = axes[1]
     t2 = data.raw[k, ..., 1] - 273.15
     im = ax.pcolormesh(data.lon, data.lat, t2, cmap="RdYlBu_r", shading="nearest")
@@ -492,7 +492,7 @@ def fig5_synoptic(data, master):
     _map_setup(ax, data.lat, data.lon)
     cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.02)
     cb.set_label("2 m temperature (°C)")
-    ax.set_title("(b) 2 m temperature", fontsize=9.0, loc="left")
+    ax.set_title("(B) 2 m temperature", fontsize=9.0, loc="left")
     fig.tight_layout()
     _save(fig, "Figure5_synoptic")
 
@@ -552,7 +552,7 @@ def fig6_case_fields(data, master):
     _map_setup(ax, data.lat, data.lon)
     ax.tick_params(labelsize=FS_TICK)
     ax.set_xlabel("Longitude (°E)", fontsize=FS_LABEL)
-    ax.set_title("(a) Analysis", fontsize=8.0, loc="left", pad=3)
+    ax.set_title("(A) Analysis", fontsize=8.0, loc="left", pad=3)
 
     axes_top = [ax]
     for i, (m, lab) in enumerate(show):
@@ -576,7 +576,7 @@ def fig6_case_fields(data, master):
         _coast(ax, data.lat, data.lon)
         _map_setup(ax, data.lat, data.lon)
         ax.tick_params(labelsize=FS_TICK)
-        ax.set_title(f"({'bcd'[i]}) {short[i]}", fontsize=8.0, loc="left", pad=3)
+        ax.set_title(f"({'BCD'[i]}) {short[i]}", fontsize=8.0, loc="left", pad=3)
         if i > 0:
             ax.tick_params(labelleft=False)
         if i < len(show) - 1:
@@ -613,7 +613,7 @@ def fig6_case_fields(data, master):
         _coast(ax, data.lat, data.lon)
         _map_setup(ax, data.lat, data.lon)
         ax.tick_params(labelsize=FS_TICK)
-        ax.set_title(f"({'efg'[i]}) bias, {short[i]}", fontsize=8.0, loc="left", pad=3)
+        ax.set_title(f"({'EFG'[i]}) bias, {short[i]}", fontsize=8.0, loc="left", pad=3)
         if i > 0:
             ax.tick_params(labelleft=False)
         if i < len(show) - 1:
@@ -676,7 +676,7 @@ def fig8_beijing(master):
         ax.spines[side].set_visible(False)
     ax.set_ylim(0, float(np.nanpercentile(obs[:, 0], 99.5)) * 1.25)
     ax.legend(frameon=False, fontsize=FS_TEXT, loc="upper right", handlelength=1.8)
-    ax.text(0.015, 0.96, "(a)", transform=ax.transAxes, fontsize=FS_PANEL,
+    ax.text(0.015, 0.96, "(A)", transform=ax.transAxes, fontsize=FS_PANEL,
             fontweight="bold", va="top")
 
     # ---------------- (b) all leads, forecast against observed
@@ -704,7 +704,7 @@ def fig8_beijing(master):
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
     ax.legend(frameon=False, fontsize=FS_TEXT, loc="upper left", handlelength=1.6)
-    ax.text(0.04, 0.96, "(b)", transform=ax.transAxes, fontsize=FS_PANEL,
+    ax.text(0.04, 0.96, "(B)", transform=ax.transAxes, fontsize=FS_PANEL,
             fontweight="bold", va="top")
 
     fig.subplots_adjust(left=0.075, right=0.985, top=0.93, bottom=0.20)
@@ -806,7 +806,7 @@ def fig9_gate_intervention(master):
         ax.spines[side].set_visible(False)
     ax.grid(axis="x", lw=0.3, color="0.9")
     ax.set_axisbelow(True)
-    ax.text(0.015, 0.965, "(a)", transform=ax.transAxes, fontsize=9.0, fontweight="bold",
+    ax.text(0.015, 0.965, "(A)", transform=ax.transAxes, fontsize=9.0, fontweight="bold",
             ha="left", va="top")
 
     # ---- (b) the two variants on the RMSE scale, honest axis and seed band
@@ -834,7 +834,7 @@ def fig9_gate_intervention(master):
         ax.spines[side].set_visible(False)
     ax.grid(axis="y", lw=0.3, color="0.9")
     ax.set_axisbelow(True)
-    ax.text(0.015, 0.965, "(b)", transform=ax.transAxes, fontsize=9.0, fontweight="bold",
+    ax.text(0.015, 0.965, "(B)", transform=ax.transAxes, fontsize=9.0, fontweight="bold",
             ha="left", va="top")
     fig.text(0.5, 0.035, "band: spread across the five training seeds",
              ha="center", va="center", fontsize=FS_TEXT, color="0.45")
@@ -900,12 +900,12 @@ def fig11_threshold_skill(master):
 
     draw(axes[0], "CSI")
     axes[0].set_ylabel("Critical success index", fontsize=FS_LABEL)
-    axes[0].text(0.03, 0.05, "(a)", transform=axes[0].transAxes, fontsize=FS_PANEL,
+    axes[0].text(0.03, 0.05, "(A)", transform=axes[0].transAxes, fontsize=FS_PANEL,
                  fontweight="bold", va="bottom")
 
     draw(axes[1], "FAR")
     axes[1].set_ylabel("False-alarm ratio", fontsize=FS_LABEL)
-    axes[1].text(0.03, 0.05, "(b)", transform=axes[1].transAxes, fontsize=FS_PANEL,
+    axes[1].text(0.03, 0.05, "(B)", transform=axes[1].transAxes, fontsize=FS_PANEL,
                  fontweight="bold", va="bottom")
 
     h, l = axes[0].get_legend_handles_labels()
@@ -925,7 +925,7 @@ def fig10_ablation_weights(master):
     fig, axes = plt.subplots(1, 2, figsize=(DOUBLE, 0.38 * DOUBLE),
                              gridspec_kw={"wspace": 0.42})
 
-    for ax, key, lab in ((axes[0], "RMSE", "(a)"), (axes[1], "CSI@1.0", "(b)")):
+    for ax, key, lab in ((axes[0], "RMSE", "(A)"), (axes[1], "CSI@1.0", "(B)")):
         vals = [ab[k][key]["mean"] for k in keys]
         errs = [ab[k][key].get("std") for k in keys]
         cols = ["#c0392b" if k == "mc_dropout" else "#5b8db8" for k in keys]
@@ -1011,7 +1011,7 @@ def figS2_physics(data, master):
                        shading="nearest", vmin=-15, vmax=15)
     _coast(axes[0], lf["lat"].values, lf["lon"].values)
     _map_setup(axes[0], lf["lat"].values, lf["lon"].values)
-    axes[0].set_title("(a) −∇·(qV), 1000–500 hPa", fontsize=9.0, loc="left")
+    axes[0].set_title("(A) −∇·(qV), 1000–500 hPa", fontsize=9.0, loc="left")
     ob = np.array(master["case"]["obs_field_lead1"])
     if ob.ndim == 3:
         ob = ob[0]
@@ -1020,7 +1020,7 @@ def figS2_physics(data, master):
                        cmap=ListedColormap(PRECIP_COLORS))
     _coast(axes[1], data.lat, data.lon)
     _map_setup(axes[1], data.lat, data.lon)
-    axes[1].set_title(f"(b) Observed precipitation {d}", fontsize=9.0, loc="left")
+    axes[1].set_title(f"(B) Observed precipitation {d}", fontsize=9.0, loc="left")
     fig.tight_layout()
     _save(fig, "FigureS2_moisture_flux")
 
@@ -1032,8 +1032,6 @@ def make_all(data, master):
     fig4_lead(master)
     fig5_synoptic(data, master)
     fig6_case_fields(data, master)
-    fig7_bias(data, master)
-    fig8_beijing(master)
     fig9_gate_intervention(master)
     fig10_ablation_weights(master)
     figS1_pod_far(master)

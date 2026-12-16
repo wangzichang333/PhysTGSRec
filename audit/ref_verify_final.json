@@ -1,0 +1,233 @@
+[
+ {
+  "key": "Bauer2015",
+  "cited_author": "Bauer",
+  "doi": "10.1038/nature14956",
+  "status": "VERIFIED",
+  "note": "Bauer, Thorpe | The quiet revolution of numerical weather prediction"
+ },
+ {
+  "key": "Sun2014",
+  "cited_author": "Sun",
+  "doi": "10.1175/bams-d-11-00263.1",
+  "status": "VERIFIED",
+  "note": "Sun, Xue | Use of NWP for Nowcasting Convective Precipitation: Recent P"
+ },
+ {
+  "key": "Skamarock2008",
+  "cited_author": "Skamarock",
+  "doi": "10.1016/j.jcp.2007.01.037",
+  "status": "VERIFIED",
+  "note": "Skamarock, Klemp | A time-split nonhydrostatic atmospheric model for weather re"
+ },
+ {
+  "key": "Chen2008",
+  "cited_author": "Chen",
+  "doi": "10.1029/2007jd009132",
+  "status": "VERIFIED",
+  "note": "Chen, Shi | Assessing objective techniques for gauge\u2010based analyses of g"
+ },
+ {
+  "key": "Ines2013",
+  "cited_author": "Vila",
+  "doi": "10.1175/jhm-d-12-056.1",
+  "status": "VERIFIED",
+  "note": "Vila, Hernandez | The Performance of Hydrological Monthly Products Using SSM/I"
+ },
+ {
+  "key": "Prudhomme2012",
+  "cited_author": "Contractor",
+  "doi": "10.1155/2015/325718",
+  "status": "VERIFIED",
+  "note": "Contractor, Alexander | How Well Do Gridded Datasets of Observed Daily Precipitation"
+ },
+ {
+  "key": "Wang2017",
+  "cited_author": "Wang",
+  "doi": "10.48550/arXiv.2103.09504",
+  "status": "VERIFIED",
+  "note": "arXiv 2103.09504 page matched"
+ },
+ {
+  "key": "Wang2023",
+  "cited_author": "Wang",
+  "doi": "10.1109/tpami.2022.3165153",
+  "status": "VERIFIED",
+  "note": "Wang, Wu | PredRNN: A Recurrent Neural Network for Spatiotemporal Predi"
+ },
+ {
+  "key": "Kochkov2024",
+  "cited_author": "Kochkov",
+  "doi": "10.1038/s41586-024-07744-y",
+  "status": "VERIFIED",
+  "note": "Kochkov, Yuval | Neural general circulation models for weather and climate"
+ },
+ {
+  "key": "Ravuri2021",
+  "cited_author": "Ravuri",
+  "doi": "10.1038/s41586-021-03854-z",
+  "status": "VERIFIED",
+  "note": "Ravuri, Lenc | Skilful precipitation nowcasting using deep generative model"
+ },
+ {
+  "key": "Zhang2023",
+  "cited_author": "Zhang",
+  "doi": "10.1038/s41586-023-06184-4",
+  "status": "VERIFIED",
+  "note": "Zhang, Long | Skilful nowcasting of extreme precipitation with NowcastNet"
+ },
+ {
+  "key": "Bi2023",
+  "cited_author": "Bi",
+  "doi": "10.1038/s41586-023-06185-3",
+  "status": "VERIFIED",
+  "note": "Bi, Xie | Accurate medium-range global weather forecasting with 3D neu"
+ },
+ {
+  "key": "Lam2023",
+  "cited_author": "Lam",
+  "doi": "10.1126/science.adi2336",
+  "status": "VERIFIED",
+  "note": "Lam, Sanchez-Gonzalez | Learning skillful medium-range global weather forecasting"
+ },
+ {
+  "key": "Fan2021",
+  "cited_author": "Fan",
+  "doi": "10.1145/3459637.3482242",
+  "status": "VERIFIED",
+  "note": "Fan, Liu | Continuous-Time Sequential Recommendation with Temporal Grap"
+ },
+ {
+  "key": "Raissi2019",
+  "cited_author": "Raissi",
+  "doi": "10.1016/j.jcp.2018.10.045",
+  "status": "VERIFIED",
+  "note": "Raissi, Perdikaris | Physics-informed neural networks: A deep learning framework "
+ },
+ {
+  "key": "Kendall2018",
+  "cited_author": "Kendall",
+  "doi": "10.1109/CVPR.2018.00781",
+  "status": "VERIFIED",
+  "note": "Cipolla, Gal | Multi-task Learning Using Uncertainty to Weigh Losses for Sc (cited author is a co-author of the record)"
+ },
+ {
+  "key": "Gal2016",
+  "cited_author": "Gal",
+  "doi": "10.48550/arXiv.1506.02142",
+  "status": "VERIFIED",
+  "note": "arXiv 1506.02142 page matched"
+ },
+ {
+  "key": "Perez2023",
+  "cited_author": "Perez",
+  "doi": "10.1016/j.jcp.2023.112342",
+  "status": "VERIFIED",
+  "note": "Perez, Maddu | Adaptive weighting of Bayesian physics informed neural netwo"
+ },
+ {
+  "key": "Karniadakis2021",
+  "cited_author": "Karniadakis",
+  "doi": "10.1038/s42254-021-00314-5",
+  "status": "VERIFIED",
+  "note": "Karniadakis, Kevrekidis | Physics-informed machine learning"
+ },
+ {
+  "key": "Beucler2021",
+  "cited_author": "Beucler",
+  "doi": "10.1103/PhysRevLett.126.098302",
+  "status": "VERIFIED",
+  "note": "Beucler, Pritchard | Enforcing Analytic Constraints in Neural Networks Emulating "
+ },
+ {
+  "key": "Rasp2024",
+  "cited_author": "Rasp",
+  "doi": "10.1029/2023MS004019",
+  "status": "VERIFIED",
+  "note": "Rasp, Hoyer | WeatherBench 2: A Benchmark for the Next Generation of Data\u2010"
+ },
+ {
+  "key": "Rasp2021",
+  "cited_author": "Rasp",
+  "doi": "10.1029/2020MS002405",
+  "status": "VERIFIED",
+  "note": "Rasp, Thuerey | Data\u2010Driven Medium\u2010Range Weather Prediction With a Resnet Pr"
+ },
+ {
+  "key": "Kalnay1996",
+  "cited_author": "Kalnay",
+  "doi": "10.1175/1520-0477(1996)077<0437:TNYRP>2.0.CO;2",
+  "status": "VERIFIED",
+  "note": "Kalnay, Kanamitsu | The NCEP/NCAR 40-Year Reanalysis Project"
+ },
+ {
+  "key": "Ebert2007",
+  "cited_author": "Ebert",
+  "doi": "10.1175/bams-88-1-47",
+  "status": "VERIFIED",
+  "note": "Ebert, Janowiak | Comparison of Near-Real-Time Precipitation Estimates from Sa"
+ },
+ {
+  "key": "Roberts2008",
+  "cited_author": "Roberts",
+  "doi": "10.1175/2007mwr2123.1",
+  "status": "VERIFIED",
+  "note": "Roberts, Lean | Scale-Selective Verification of Rainfall Accumulations from "
+ },
+ {
+  "key": "Doswell1996",
+  "cited_author": "Doswell",
+  "doi": "10.1175/1520-0434(1996)011<0560:FFFAIB>2.0.CO;2",
+  "status": "VERIFIED",
+  "note": "Doswell, Brooks | Flash Flood Forecasting: An Ingredients-Based Methodology"
+ },
+ {
+  "key": "Slingo1980",
+  "cited_author": "Slingo",
+  "doi": "10.1002/qj.49710645008",
+  "status": "VERIFIED",
+  "note": "Slingo | A cloud parametrization scheme derived from GATE data for us"
+ },
+ {
+  "key": "Morrison2005",
+  "cited_author": "Morrison",
+  "doi": "10.1175/jas3446.1",
+  "status": "VERIFIED",
+  "note": "Morrison, Curry | A New Double-Moment Microphysics Parameterization for Applic"
+ },
+ {
+  "key": "Shi2015",
+  "cited_author": "Shi",
+  "doi": "10.48550/arXiv.1506.04214",
+  "status": "VERIFIED",
+  "note": "arXiv 1506.04214 page matched"
+ },
+ {
+  "key": "Huffman2020",
+  "cited_author": "Huffman",
+  "doi": "10.1007/978-3-030-24568-9_19",
+  "status": "VERIFIED",
+  "note": "Huffman, Bolvin | Integrated Multi-satellite Retrievals for the Global Precipi"
+ },
+ {
+  "key": "Wilks2011",
+  "cited_author": "Wilks",
+  "doi": "10.1016/B978-0-12-385022-5.00001-4",
+  "status": "VERIFIED",
+  "note": "Wilks | Introduction"
+ },
+ {
+  "key": "Kessler1969",
+  "cited_author": "Kessler",
+  "doi": "10.1007/978-1-935704-36-2_1",
+  "status": "VERIFIED",
+  "note": "Kessler | On the Distribution and Continuity of Water Substance in Atm"
+ },
+ {
+  "key": "Rossi2020",
+  "cited_author": "Ayzel",
+  "doi": "10.5194/gmd-2020-30",
+  "status": "VERIFIED",
+  "note": "Ayzel, Scheffer | RainNet v1.0: a convolutional neural network for radar-based"
+ }
+]

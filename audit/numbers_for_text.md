@@ -1,0 +1,217 @@
+# Values quoted in the manuscript
+
+| slot | value |
+|---|---|
+| ABL_SENTENCE | The physics constraints therefore do not compensate for the loss of skill relative to AttentionUNet, DGMR_full, Persistence_blend, UNet. |
+| ATT_ETS1 | 0.140 |
+| ATT_RMSE | 5.261 |
+| AUT_MEAN | 2.32 |
+| AUT_PT_RMSE | 6.75 |
+| BEST_CSI01 | 0.376 |
+| BEST_CSI1 | 0.316 |
+| BEST_CSI5 | 0.121 |
+| BEST_DL | UNet |
+| BEST_DL_CSI1 | 0.316 |
+| BEST_DL_RMSE | 5.27 |
+| BEST_ETS01 | 0.021 |
+| BEST_ETS1 | 0.138 |
+| BEST_ETS5 | 0.082 |
+| BEST_HSS01 | 0.041 |
+| BEST_HSS1 | 0.243 |
+| BEST_HSS5 | 0.152 |
+| BEST_REL | 0.1581 |
+| BEST_RES | 0.0234 |
+| BEST_RMSE_10 | 12.80 |
+| BEST_RMSE_5_10 | 4.64 |
+| BEST_SENTENCE | No model improves on climatology by a margin that clears the seed spread, so the deep models should be read as tied with the statistical references rather than ranked above them. |
+| BJ_LAT | 40.2 |
+| BJ_LON | 116.2 |
+| BJ_N | None |
+| BJ_PERS_RMSE | 4.90 |
+| BJ_PT_MAE | 1.33 |
+| BJ_PT_R | 0.437 |
+| BJ_PT_RMSE | 3.44 |
+| BJ_TG_R | 0.423 |
+| BJ_TG_RMSE | 3.43 |
+| BLOCK | 7 |
+| BR_LEAN | 41,856 |
+| BR_WIDE | 61,408 |
+| C01_116K | 0.033 |
+| C01_96K | 0.008 |
+| C01_GAP | 0.025 |
+| C01_PSD | 0.029 |
+| C01_RATIO | 4.2 |
+| C01_SD | 0.006 |
+| C01_T | +1.91 |
+| C10_GAP | 0.0013 |
+| C10_SD | 0.0059 |
+| C5_116K | 0.0814 |
+| C5_244K | 0.0824 |
+| C5_96K | 0.0821 |
+| C5_GAP | 0.0010 |
+| C5_SD | 0.0074 |
+| CASE_BEST_MAX | 157.00 |
+| CASE_DATE | 2021-09-14 |
+| CASE_MAX | 167.30 |
+| CASE_MEAN | 6.06 |
+| CASE_PERS_RMSE | 15.21 |
+| CASE_PT_BIAS | -1.81 |
+| CASE_PT_RMSE | 12.57 |
+| CASE_TG_BIAS | -1.55 |
+| CASE_TG_RMSE | 12.45 |
+| CLIM_CSI1 | 0.305 |
+| CLIM_RMSE | 5.26 |
+| CSI1_GAIN | 7.9 |
+| CUT_DEEP_PARAMS | 67,904 |
+| DGMRF_ETS1 | 0.137 |
+| DGMRF_RMSE | 5.271 |
+| DGMRS_ETS1 | 0.035 |
+| DGMRS_RMSE | 5.320 |
+| DRY_FRAC | 58.7 |
+| EFF_GAP_ATT | 0.45 |
+| EFF_GAP_DGMRF | 0.28 |
+| ETS1_GAIN | 41.9 |
+| ETS1_T | 3.70 |
+| FETCH_DATE | the NOAA PSL archive |
+| F_GT10 | 8.7 |
+| F_GT50 | 0.65 |
+| GATE_DIFF | 0.38 |
+| GATE_DRMSE | 0.004 |
+| GATE_OFF_CSI | 0.302 |
+| GATE_OFF_RMSE | 5.29 |
+| GATE_ON_CSI | 0.311 |
+| GATE_ON_RMSE | 5.29 |
+| GATE_REL | 18.9 |
+| GPU | a single workstation, on CPU (no accelerator was used for any run) |
+| GRAPH_PCT | 23.4 |
+| HIST | 16 |
+| HORIZON | 6 |
+| IFS_CSI1 | 0.106 |
+| IFS_N | 176 |
+| IFS_RMSE | 8.03 |
+| IFS_SENTENCE | IFS HRES is verified on the 176 start dates for which the WeatherBench 2 archive holds a complete forecast and reaches 8.03 mm/day. |
+| L1_CSI1 | 0.309 |
+| L1_RMSE | 5.29 |
+| L1_STD | 0.03 |
+| LAM_B | 1 |
+| LEAN_SAVING | 56 |
+| MAE_DIFF | 10.2 |
+| MAX_EPOCHS | 200 |
+| MC | 8 |
+| MEAN_JAN | 0.93 |
+| MEAN_JUL | 5.89 |
+| MEAN_P | 3.00 |
+| MIN_CSI01 | 0.366 |
+| MS_GAIN | 0.12 |
+| MS_PARAMS_ADDED | 41,856 |
+| MS_PARAMS_AFTER | 109,287 |
+| MS_PARAMS_BEFORE | 67,431 |
+| ND_DRMSE | +0.012 |
+| ND_GETS | 0.024 |
+| ND_T_ETS | − 1.19 |
+| ND_T_RMSE | +0.57 |
+| NP_DETS | 0.005 |
+| NP_DRMSE | +0.005 |
+| NP_ETS | 0.132 |
+| NP_T | − 0.43 |
+| NP_T_RMSE | +0.48 |
+| NS_CSI | 0.225 |
+| NS_ETS | 0.007 |
+| NS_GAP | 0.129 |
+| NS_T | − 44.3 |
+| N_DAYS | 1012 |
+| N_LAND | 1791 |
+| N_LAT | 50 |
+| N_LAYERS | 2 |
+| N_LON | 50 |
+| N_PARAMS | 109,287 |
+| N_SEEDS | 5 |
+| P99_P | 42.01 |
+| PARAM_RATIO_ATT | 2.3 |
+| PARAM_RATIO_DGMRF | 3.7 |
+| PATIENCE | 12 |
+| PERIOD | 2019-06-01 to 2022-03-08 |
+| PERS_CSI10T | 0.080 |
+| PERS_L1 | 6.21 |
+| PERS_L6 | 7.34 |
+| PERS_RMSE | 7.22 |
+| PRE_MS_CSI1 | 0.222 |
+| PRE_MS_RMSE | 5.41 |
+| PT_BRIER_SD | 0.021 |
+| PT_CORR | 0.267 |
+| PT_CSI01 | 0.373 |
+| PT_CSI01_GAP | 0.0025 |
+| PT_CSI01_SD | 0.0123 |
+| PT_CSI1 | 0.311 |
+| PT_CSI10 | 0.024 |
+| PT_CSI10T | 0.024 |
+| PT_CSI1_GAP | 0.0048 |
+| PT_CSI1_SD | 0.0103 |
+| PT_CSI5 | 0.113 |
+| PT_CSI5_GAP | 0.0086 |
+| PT_CSI5_SD | 0.0049 |
+| PT_ETS01 | 0.017 |
+| PT_ETS1 | 0.136 |
+| PT_ETS1_SD | 0.018 |
+| PT_ETS5 | 0.075 |
+| PT_FAR1 | 0.662 |
+| PT_FREQ1 | 0.521 |
+| PT_HSS01 | 0.032 |
+| PT_HSS1 | 0.240 |
+| PT_HSS5 | 0.139 |
+| PT_L1 | 5.06 |
+| PT_L1_ADV | 1.15 |
+| PT_L2 | 5.33 |
+| PT_L3 | 5.36 |
+| PT_L4 | 5.36 |
+| PT_L5 | 5.34 |
+| PT_L6 | 5.25 |
+| PT_L6_ADV | 2.09 |
+| PT_MAE | 2.23 |
+| PT_REL | 0.1502 |
+| PT_RES | 0.0216 |
+| PT_RMSE | 5.285 |
+| PT_RMSE_10 | 12.96 |
+| PT_RMSE_5_10 | 4.89 |
+| PT_UNET_DBRIER | 0.0078 |
+| PT_UNET_GAP | 0.02 |
+| RMSE_DIFF | 0.7 |
+| SEED_SPREAD | 0.05 |
+| SIG_SENTENCE | Pairwise Diebold-Mariano tests with Holm correction find that the model is faster than ConvLSTM, PredRNN and Persistence; indistinguishable from Climatology, AttentionUNet, UNet, DGMR full, Weekly mean, TGSRec and DGMR simplified; slower than Persistence blend. |
+| STD_P | 8.65 |
+| TEST_INIT | 176 |
+| TEST_RANGE | 2021-09-06 to 2022-02-28 |
+| TEST_SEASONS | September-February |
+| TG_CSI1 | 0.288 |
+| TG_CSI10 | 0.002 |
+| TG_ETS1 | 0.096 |
+| TG_MAE | 2.46 |
+| TG_RMSE | 5.32 |
+| THRESHOLDS | 0.1, 1, 5, 10, 25 |
+| TRAIN_INIT | 639 |
+| TRAIN_RANGE | 2019-06-01 to 2021-02-28 |
+| TUNE_BEST_ETS | 0.142 |
+| TUNE_LONG_GAIN | +0.0053 |
+| TUNE_SE | 0.45 |
+| TUNE_VS_ATT | 0.0018 |
+| TUNE_WD_GAIN | +0.0017 |
+| T_D20 | +0.13 |
+| T_D20_RMSE | − 0.60 |
+| T_D22 | − 0.19 |
+| UNET20_ETS | 0.138 |
+| UNET20_RMSE | 5.274 |
+| UNET_ETS1 | 0.138 |
+| UNET_RMSE | 5.267 |
+| VAL_INIT | 166 |
+| VAL_RANGE | 2021-03-19 to 2021-08-31 |
+| WET_FRAC | 99.8 |
+| WIN_MEAN | 1.01 |
+| WIN_PT_RMSE | 3.34 |
+| W_FIXED_RMSE | 5.29 |
+| W_KENDALL_RMSE | 5.29 |
+| W_MC_RMSE | 5.30 |
+| W_PCTCT_RMSE | None |
+| W_PHYSONLY_RMSE | 5.29 |
+| W_SENTENCE | All six weighting schemes lie within 0.02 mm/day of one another (best linear warmup at 5.28 mm/day), which is smaller than the seed-to-seed spread of any single scheme. |
+| W_SPREAD | 0.02 |
+| W_WARM_RMSE | 5.28 |

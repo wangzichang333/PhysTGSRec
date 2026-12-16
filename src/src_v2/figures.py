@@ -806,7 +806,7 @@ def fig9_gate_intervention(master):
         ax.spines[side].set_visible(False)
     ax.grid(axis="x", lw=0.3, color="0.9")
     ax.set_axisbelow(True)
-    ax.text(0.015, 0.965, "(A)", transform=ax.transAxes, fontsize=9.0, fontweight="bold",
+    ax.text(0.02, 1.10, "(A)", transform=ax.transAxes, fontsize=FS_PANEL, fontweight="bold",
             ha="left", va="top")
 
     # ---- (b) the two variants on the RMSE scale, honest axis and seed band
@@ -834,9 +834,9 @@ def fig9_gate_intervention(master):
         ax.spines[side].set_visible(False)
     ax.grid(axis="y", lw=0.3, color="0.9")
     ax.set_axisbelow(True)
-    ax.text(0.015, 0.965, "(B)", transform=ax.transAxes, fontsize=9.0, fontweight="bold",
+    ax.text(0.02, 1.10, "(B)", transform=ax.transAxes, fontsize=FS_PANEL, fontweight="bold",
             ha="left", va="top")
-    fig.text(0.5, 0.035, "band: spread across the five training seeds",
+    fig.text(0.5, 0.085, "band: spread across the five training seeds",
              ha="center", va="center", fontsize=FS_TEXT, color="0.45")
 
     fig.subplots_adjust(left=0.20, right=0.985, top=0.86, bottom=0.36,

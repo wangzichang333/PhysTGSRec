@@ -1,0 +1,26 @@
+{
+  "experiment": "dry-day / wet-gate attempts",
+  "attempts": [
+    {
+      "name": "log-domain loss term",
+      "result": "no change in wet fraction (0.61)",
+      "verdict": "rejected"
+    },
+    {
+      "name": "event thresholds rebalanced to (1.0,5.0)",
+      "result": "freq@0.1 unchanged at 1.000",
+      "verdict": "rejected"
+    },
+    {
+      "name": "learnable wet/dry gate, zero init",
+      "result": "gate saturated, ETS@0.1 = 0.000",
+      "verdict": "rejected"
+    },
+    {
+      "name": "learnable wet/dry gate, small init",
+      "result": "freq@0.1 = 0.998, ETS@0.1 = 0.001",
+      "verdict": "rejected"
+    }
+  ],
+  "diagnosis": "An SSE-trained continuous field converges to the conditional mean, which in this zero-inflated target is positive at every cell. Four independent attempts to make it produce dry cells failed, which is consistent with the loss rather than the architecture being the cause. A probabilistic or mixed discrete-continuous output is the only remaining route and is left as future work."
+}

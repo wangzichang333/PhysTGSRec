@@ -1,0 +1,10 @@
+﻿{
+ "method": "quantile mapping fitted on the validation block",
+ "status": "REJECTED - degrades skill",
+ "measured": {
+   "raw": {"RMSE": 5.274, "CSI@1": 0.301, "FAR@1": 0.685, "FREQ@1": 0.608},
+   "qmap": {"RMSE": 5.913, "CSI@1": 0.128, "FAR@1": 0.572, "FREQ@1": 0.079}
+ },
+ "reason": "The validation block (Mar-Aug, 4.69 mm/day) is a different regime from the test block (Sep-Feb, 1.65 mm/day). A quantile map fitted on the wet season over-corrects the dry season: it collapses the wet fraction to 0.079 against an observed 0.219 and nearly doubles the RMSE. The correction is therefore not applied; the raw forecasts are reported.",
+ "note": "The positive bias of the raw forecasts (+0.33 mm/day) and their over-forecasting of the wet fraction are reported as a limitation rather than post-corrected across a regime boundary."
+}

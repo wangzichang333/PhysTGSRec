@@ -246,7 +246,8 @@ def table(doc, header: List[str], rows: List[List[str]], *, caption=None, note=N
         cp.paragraph_format.space_before = Pt(10)
         cp.paragraph_format.space_after = Pt(4)
         lead, *rest = caption
-        r = cp.add_run(lead)
+        # Frontiers sets the caption as "Table 1. <text>", with a full stop after the label
+        r = cp.add_run(lead + ".")
         r.font.bold = True
         r.font.size = Pt(10)
         r2 = cp.add_run(" " + " ".join(rest) if rest else "")
@@ -332,16 +333,23 @@ def _no_borders_left_right(cell):
 
 
 def references(doc, refs: List[Dict]):
-    """Harvard style, hanging indent, sorted by first author."""
-    def keyf(r):
-        return (r.get("first_author", ""), r.get("year", 0))
-    for r in sorted(refs, key=keyf):
+    """Vancouver style: numbered in order of first citation, hanging indent.
+
+    Frontiers in Environmental Science uses the Vancouver (numbered) system. The entries in
+    references.json are already in citation order and carry their number in "n", so the list
+    is emitted in that order with the number prefixed.
+    """
+    ordered = sorted(refs, key=lambda r: r.get("n", 10 ** 6))
+    for r in ordered:
         p = doc.add_paragraph()
         pf = p.paragraph_format
         pf.left_indent = Cm(1.0)
         pf.first_line_indent = Cm(-1.0)
         pf.space_after = Pt(6)
         pf.line_spacing_rule = WD_LINE_SPACING.SINGLE
+        num = p.add_run(f"{r['n']}. ")
+        num.font.size = Pt(10)
+        num.font.name = BODY_FONT
         run = p.add_run(r["text"])
         run.font.size = Pt(10)
         run.font.name = BODY_FONT
